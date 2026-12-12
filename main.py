@@ -5,7 +5,8 @@ Writes one line, in the router's own voice, to entry.txt.
 The line was locked by team peer review: the apology format the
 title asks for, one router-specific technical detail (the
 neighbor's microwave screaming on the same channel), and a
-physical punchline at the end (played dead).
+physical punchline at the end (played dead). One line, 122
+characters, under the 200-character cap.
 """
 
 import os
